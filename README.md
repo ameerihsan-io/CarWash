@@ -102,13 +102,6 @@ CarWashScheduler/
 - Reports (daily revenue, popular packages)
 - SMS/email booking reminders
 
-## 👥 Team
-
-- [Your Name]
-- [Teammate 1]
-- [Teammate 2]
-- [Teammate 3]
-
 ## 📄 License
 
 This project is for educational purposes. Licensed under the [MIT License](LICENSE).
